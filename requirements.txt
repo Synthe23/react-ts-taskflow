@@ -1,0 +1,6 @@
+* components → reusable UI pieces
+* pages → full screens
+* types → interfaces and type aliases
+* hooks → custom React hooks
+* utils → helper functions
+* assets → images, icons, fonts
